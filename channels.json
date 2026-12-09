@@ -1,4 +1,3 @@
-
 [
   {
     "id": "demo_livebox_001",
@@ -9,7 +8,7 @@
     "quality": "HD",
     "movie": false,
     "status": "active",
-    "primary": "http://livebox.pro:80/live/Raj1234/Raj1234/124281.ts",
+    "primary": "YOUR_STREAM_URL",
     "streams": [],
     "backups": [],
     "hidden": false
