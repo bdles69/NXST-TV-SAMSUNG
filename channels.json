@@ -1,1 +1,14 @@
-
+{
+  "id": "demo_livebox_001",
+  "name": "LIVEBOX TEST",
+  "number": 112,
+  "category": "DEMO",
+  "logo": "",
+  "quality": "HD",
+  "movie": false,
+  "status": "active",
+  "primary": "http://livebox.pro:80/live/Raj1234/Raj1234/124281.ts",
+  "streams": [],
+  "backups": [],
+  "hidden": false
+}
